@@ -24,9 +24,9 @@ This is often useful as it can take a long time to render the entire tutorial.
 
 Changes to code can be pushed like usual, on the condition that the html files you want to push are in the `docs` folder.
 
-# Note on data sets
+## Data sets
 
-The data sets that coincide with this tutorial are labeled as follows (this will be most helpful to the members of our lab making contributions to this tutorial):
+The data sets that coincide with this tutorial are labeled as follows:
 
 - penncath.bed/bim/fam: raw `PLINK` data -- no quality control or imputation 
 
